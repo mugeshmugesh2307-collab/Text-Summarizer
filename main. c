@@ -1,0 +1,49 @@
+
+#include <stdio.h>
+#include <string.h>
+#include <ctype.h>
+
+int main()
+{
+    char text[2000];
+    char sentence[500];
+    int i, j = 0, count = 0;
+
+    printf("TEXT SUMMARIZER\n");
+    printf("Enter a paragraph:\n");
+
+    fgets(text, sizeof(text), stdin);
+
+    printf("\nSummarized Text:\n");
+
+    for (i = 0; text[i] != '\0'; i++)
+    {
+        sentence[j++] = text[i];
+
+        if (text[i] == '.' || text[i] == '!' || text[i] == '?')
+        {
+            sentence[j] = '\0';
+
+            if (count < 2)
+            {
+                printf("%s", sentence);
+                count++;
+            }
+
+            j = 0;
+        }
+    }
+
+    if (j > 0 && count < 2)
+    {
+        sentence[j] = '\0';
+        printf("%s", sentence);
+    }
+
+    if (count == 0 && j == 0)
+    {
+        printf("%s", text);
+    }
+
+    return 0;
+}
