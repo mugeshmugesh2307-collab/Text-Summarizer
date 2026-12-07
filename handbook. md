@@ -1,0 +1,76 @@
+TEXT SUMMARIZER
+
+Project Handbook
+
+1. Introduction
+
+A Text Summarizer is a simple application that reduces a long paragraph into a shorter and meaningful summary. It helps users understand important information quickly without reading the entire text.
+
+2. Objective
+
+- To summarize long paragraphs.
+- To identify important sentences.
+- To save reading time.
+- To display short and meaningful content.
+
+3. Technologies Used
+
+- Programming Language: C
+- Header Files: "stdio.h", "string.h", "ctype.h"
+- Platform: GCC Compiler / VS Code
+
+4. Working Principle
+
+1. The user enters a paragraph.
+2. The program reads the input text.
+3. It processes the sentences.
+4. It identifies important sentences using simple rules.
+5. It displays the summarized text.
+
+5. Features
+
+- Simple user interface.
+- Accepts paragraph input.
+- Processes text sentence by sentence.
+- Displays a short summary.
+- Easy to understand and use.
+
+6. Applications
+
+- Summarizing study notes.
+- Shortening long paragraphs.
+- Quick reading of information.
+- Preparing short descriptions.
+- Understanding lengthy text.
+
+7. Advantages
+
+- Saves time.
+- Easy to use.
+- Reduces lengthy content.
+- Helps students in learning.
+- Provides quick information.
+
+8. Limitations
+
+- Basic summarization rules may miss important meanings.
+- The output depends on the input text.
+- It may not understand complex sentences.
+
+9. Future Enhancements
+
+- Add keyword extraction.
+- Improve sentence selection.
+- Support multiple languages.
+- Develop a graphical user interface.
+- Add file upload support.
+
+10. Conclusion
+
+The Text Summarizer is a useful project developed using the C programming language. It helps users convert long paragraphs into shorter text. This project improves basic programming knowledge and demonstrates text processing concepts.
+
+11. Author
+
+Project: Text Summarizer
+Language: C
+Repository: GitHub
